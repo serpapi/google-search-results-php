@@ -207,7 +207,7 @@ make test example
 
 ## Composer example
 
-see: https://github.com/serpapi/google-search-results-php/example_composer/
+see: [the example composer.json](https://github.com/serpapi/google-search-results-php/blob/master/example_composer/composer.json)
 
 To run the code.
  - git clone https://github.com/serpapi/google-search-results-php
